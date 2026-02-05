@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Generated reports
+generated/
+
+# Logs
+*.log
+
+# Runtime
+run-tests.mjs
+flaky-report.json
+flaky-report.csv
+flaky-report.html
+
+# Coverage
+coverage/

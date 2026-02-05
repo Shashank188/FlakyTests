@@ -1,0 +1,9 @@
+Test,FlakinessScore,FailureRate,Classifications,AvgDuration,DurationVariance,RetryRate,Recommendations
+"orderDependent",75,50,"orderDependent; retryOnlyFailure; passFailOscillation",108,31,25,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort; Make tests independent, avoid shared state"
+"timeSensitive",65,40,"timeSensitive; retryOnlyFailure; passFailOscillation",96,32,15,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort; Increase timeouts, avoid time-based assertions, mock timers"
+"userLogin",55,30,"retryOnlyFailure; passFailOscillation",100,33,15,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort"
+"paymentProcess",50,25,"retryOnlyFailure; passFailOscillation",108,29,5,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort"
+"asyncCleanup",50,25,"asyncCleanupLeak; retryOnlyFailure; passFailOscillation",108,29,20,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort; Ensure proper cleanup in afterEach, use async/await correctly"
+"dataFetch",45,20,"retryOnlyFailure; passFailOscillation",100,35,10,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort"
+"envSpecific",40,15,"environmentSpecific; retryOnlyFailure; passFailOscillation",97,24,5,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort; Standardize test environment, use env vars for config"
+"networkCall",35,10,"retryOnlyFailure; networkDependence; passFailOscillation",92,33,5,"Run tests in isolation to avoid interference; Investigate intermittent failures, add retries only as last resort; Use mocks for network calls, add retry logic with backoff"

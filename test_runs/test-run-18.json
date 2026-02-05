@@ -1,0 +1,87 @@
+{
+  "testResults": [
+    {
+      "title": "userLogin",
+      "status": "failed",
+      "duration": 59,
+      "retries": 1,
+      "failureMessages": [
+        "Failed in run 18"
+      ]
+    },
+    {
+      "title": "dataFetch",
+      "status": "passed",
+      "duration": 149,
+      "retries": 0,
+      "failureMessages": []
+    },
+    {
+      "title": "paymentProcess",
+      "status": "failed",
+      "duration": 119,
+      "retries": 0,
+      "failureMessages": [
+        "Failed in run 18"
+      ]
+    },
+    {
+      "title": "asyncCleanup",
+      "status": "passed",
+      "duration": 123,
+      "retries": 0,
+      "failureMessages": []
+    },
+    {
+      "title": "networkCall",
+      "status": "passed",
+      "duration": 149,
+      "retries": 0,
+      "failureMessages": []
+    },
+    {
+      "title": "orderDependent",
+      "status": "failed",
+      "duration": 72,
+      "retries": 1,
+      "failureMessages": [
+        "Failed in run 18"
+      ]
+    },
+    {
+      "title": "timeSensitive",
+      "status": "failed",
+      "duration": 65,
+      "retries": 1,
+      "failureMessages": [
+        "Failed in run 18"
+      ]
+    },
+    {
+      "title": "envSpecific",
+      "status": "failed",
+      "duration": 124,
+      "retries": 0,
+      "failureMessages": [
+        "Failed in run 18"
+      ]
+    },
+    {
+      "title": "stableTest1",
+      "status": "passed",
+      "duration": 110,
+      "retries": 0,
+      "failureMessages": []
+    },
+    {
+      "title": "stableTest2",
+      "status": "passed",
+      "duration": 136,
+      "retries": 0,
+      "failureMessages": []
+    }
+  ],
+  "startTime": 1770257411260.259,
+  "endTime": 1770257430570,
+  "success": true
+}
